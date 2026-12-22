@@ -1,0 +1,7 @@
+require('./test/check')
+require('./test/name')
+require('./test/advertiser')
+require('./test/browser')
+require('./test/fake')
+require('./test/teardown')
+require('./test/stress')
